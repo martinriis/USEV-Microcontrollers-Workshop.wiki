@@ -7,6 +7,24 @@ The STM32F302R8 has three I<sup>2</sup>C (Inter-Integrated Circuit) peripherals,
 | I2C2 | PA10 | PA9 | `Wire2` |
 | I2C3 | PB5 | PA8 | `Wire3` |
 
+### I<sup>2</sup>C Example
+```c++
+#include <Wire.h>
+//            SDA  SCL
+TwoWire Wire1(PB7, PB6);
+
+void setup() {
+  Wire2.begin(); 
+}
+
+void loop() {
+  Wire2.beginTransmission(0x71);
+  Wire2.write('Hello World!');
+  Wire2.endTransmission();
+  delay(1000);
+}
+```
+
 ## U(S)ART
 The STM32F302R8 has three USART (Universal Synchronous/Asynchronous Receiver Transmitter) peripherals, all of which are broken out to the headers on the NUCLEO development board.
 
