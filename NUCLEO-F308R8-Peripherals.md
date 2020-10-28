@@ -17,3 +17,11 @@ On the NUCLEO-F302R8 development board, the USB/UART converter is connected to `
 | USART1 | PA9/PB6 | PA10/PB7 | `Serial1` |
 | USART2 | PA2/PA14/PB3 | PA3/PA15/PB4 | `Serial2` |
 | USART3 | PB9/PB10 | PB8/PB11 | `Serial3` |
+
+## SPI
+The STM32F302R8 has two SPI (Serial Peripheral Interface) peripherals, all of which are broken out to the headers on the NUCLEO development board.
+
+| Peripheral | MOSI Pin | MISO Pin | SCLK Pin | SPI Port Name |
+|---|---|---|---|---|
+| SPI2 | PA11/PB15 | PA10/PB14 | PB13 | `SPI2` |
+| SPI3 | PB5/PC12 | PB4/PC11 | PB3/PC10 | `SPI3` |
