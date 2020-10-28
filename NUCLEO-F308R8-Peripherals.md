@@ -8,6 +8,8 @@ The STM32F302R8 has three I<sup>2</sup>C (Inter-Integrated Circuit) peripherals,
 | I2C3 | PB5 | PA8 | `Wire3` |
 
 ### I<sup>2</sup>C Example
+This example sends the text 'Hello World!' to I2C device 0x71 every second via I2C1 on pins PB7 and PB6.
+
 ```c++
 #include <Wire.h>
 //            SDA  SCL
